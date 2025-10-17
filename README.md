@@ -1,6 +1,8 @@
-# Ejercicio M7_AE2 
+# Ejercicio M7_AE2  
+Por Álvaro Ortega Hamel  
+
 **Django con MySQL y Operaciones CRUD**
-Por Álvaro Ortega Hamel
+
 
 ---
 
